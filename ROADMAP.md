@@ -14,7 +14,8 @@ release roadmap.
 - [x] Output channel and Run status-bar action.
 - [x] Basic manifest, grammar, snippet and JavaScript validation script.
 - [ ] Manual VS Code installation and platform testing.
-- [ ] Package and verify a VSIX.
+- [x] Package a VSIX in CI and upload it as a workflow artifact.
+- [ ] Install the VSIX manually and test the extension in VS Code.
 
 ## 0.2.0 — Diagnostics foundation
 
