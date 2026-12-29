@@ -18,8 +18,9 @@ release roadmap.
 
 ## 0.2.0 — Diagnostics foundation
 
-- [ ] Specify stable compiler diagnostic codes and source ranges.
-- [ ] Add a machine-readable diagnostics interface to the compiler.
+- [x] Draft the [compiler diagnostics schema v1 proposal](https://github.com/suru-language/suru/blob/main/docs/compiler/diagnostics-v1.md).
+- [ ] Review and finalize stable diagnostic codes, source ranges and module provenance.
+- [ ] Implement the machine-readable diagnostics interface in the SURU compiler.
 - [ ] Map compiler diagnostics to VS Code Problems.
 - [ ] Add tests for line/column conversion and file paths with spaces.
 - [ ] Test compiler-not-found and compiler-failure behavior.
