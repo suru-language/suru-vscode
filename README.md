@@ -85,7 +85,9 @@ npm install --global @vscode/vsce
 vsce package
 ```
 
-Install the generated VSIX using **Extensions: Install from VSIX...** in VS Code.
+The GitHub Actions workflow also packages a VSIX after the validation tests pass and uploads it as a 14-day workflow artifact. Open the successful run in [Actions](https://github.com/suru-language/suru-vscode/actions), download the artifact named `suru-vscode-<commit-sha>`, and extract the VSIX for installation. This CI artifact is intended for manual testing; it is not a Marketplace release.
+
+Install a VSIX using **Extensions: Install from VSIX...** in VS Code.
 
 To publish to the Visual Studio Marketplace, the publisher account `suru-language` must be registered and authorized. Marketplace publication has not yet been performed.
 
